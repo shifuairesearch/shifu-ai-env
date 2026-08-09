@@ -85,6 +85,12 @@ cat ~/.shifu-ai-env/version
 
 回報時請附上：這行的輸出、你的 macOS 版本、終端機上的錯誤訊息（截圖就好）。
 
+## 授權
+
+免費使用，個人與商業用途皆可，不限台數。詳見 [使用條款](LICENSE)。
+
+本軟體僅以安裝包形式提供，原始碼不公開。它安裝的 git、Homebrew、Claude Code、Node.js、uv、jq、ffmpeg 等工具皆透過各自的官方管道取得，各受其原本授權條款約束。
+
 ---
 
 由 [SHIFU AI 研究所](https://shifu.tw) 製作與維護。
